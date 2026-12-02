@@ -7,7 +7,7 @@ Release packages include the following separately licensed native software:
 | Component | Version | License used | Source |
 | --- | --- | --- | --- |
 | Haivision libsrt | 1.5.7 | Mozilla Public License 2.0; some files carry the University of Illinois UDT license (BSD-3-Clause), Aladdin's MD5 license (Zlib), or the Unlicense | [Exact source revision](https://github.com/Haivision/srt/tree/899348d8318eb9a3c5a5b6ec43c4a1114288773a) |
-| OpenSSL | 3.5.9 | Apache License 2.0 | [Official release](https://github.com/openssl/openssl/releases/tag/openssl-3.5.9) |
+| OpenSSL | 3.5.10 | Apache License 2.0 | [Official release](https://github.com/openssl/openssl/releases/tag/openssl-3.5.10) |
 | GCC runtime libraries (libstdc++, libgcc), Linux runtimes only | From the GCC 14 build toolchain | GPL-3.0-or-later WITH GCC Runtime Library Exception 3.1 | [GCC releases](https://gcc.gnu.org/releases.html) |
 | Microsoft Visual C++ runtime libraries (C runtime, Universal CRT, C++ standard library), `win-x64` only | From the Visual Studio 2022 build tools | Visual Studio license terms for redistributable code | Linked statically into `srt.dll` with `/MT` |
 
